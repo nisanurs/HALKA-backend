@@ -1,0 +1,16 @@
+
+@token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhYTgwMmMyNjExZjI5MGI1NzJiZjE4OCIsInVzZXJuYW1lIjoibmlzYXN1dGN1IiwiaWF0IjoxNzg5NDU2NDIyLCJleHAiOjE3ODk1NDI4MjJ9.8CW8hdUFsZ-OMMyN7SmWwCgJ0O4Erf4iRaybMaqRW0c
+@eventId = 6aa8e96d58a05290b8208b29
+
+### Önce Giriş Yap ve Token Al
+
+### 1. Etkinlik Yorumlarını Getir
+
+POST http://localhost:5000/api/events/{{eventId}}/reviews
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "text": "Harika bir etkinlikti, çok şey öğrendik!",
+  "rating": 5
+}
