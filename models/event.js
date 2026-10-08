@@ -17,7 +17,7 @@ const eventSchema = new mongoose.Schema(
         },
         time: {
             type: String,
-            required: true, // veya isteğe bağlı yapabilirsin
+            required: true,
         },
         location: {
             type: String,
@@ -29,6 +29,13 @@ const eventSchema = new mongoose.Schema(
             required: true,
             ref: 'User',
         },
+        // --- YENİ: Etkinliğe katılanlar listesi ---
+        attendees: [
+            {
+                type: mongoose.Schema.Types.ObjectId,
+                ref: 'User',
+            },
+        ],
     },
     { timestamps: true }
 );

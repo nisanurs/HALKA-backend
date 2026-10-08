@@ -4,7 +4,6 @@ const reviewSchema = new mongoose.Schema(
     {
         text: {
             type: String,
-            required: [true, 'Yorum metni boş olamaz'],
             trim: true,
         },
         rating: {
